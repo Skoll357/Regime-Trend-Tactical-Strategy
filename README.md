@@ -31,5 +31,6 @@ To ensure the code runs out-of-the-box, I have kept all original filenames:
 ---
 
 ## 💡 Summary of Tactical Alpha
-*   **Traditional Balanced (1/3)**: 7.07% Ann. Return | 32.17% Max Drawdown.
-*   **My Dynamic Tactical Strategy**: **16.55% Ann. Return** | **19.86% Max Drawdown**.
+*   **Traditional Balanced (1/3)**: 9.22% Ann. Return | 30.36% Max Drawdown.
+*   **My Dynamic Tactical Strategy**: **19.14% Ann. Return** | **17.83% Max Drawdown**.
+*   **Result**: **+9.92 percentage points** in annualized return, with a **12.53 percentage-point reduction** in maximum drawdown.
